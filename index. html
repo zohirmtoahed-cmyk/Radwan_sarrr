@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zohir Dev ⚡ Portfolio</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap');
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Cairo', sans-serif; }
+    body {
+      background: radial-gradient(circle at center, #001220, #000);
+      color: #fff;
+      overflow-x: hidden;
+      animation: bgPulse 6s infinite alternate ease-in-out;
+    }
+
+    @keyframes bgPulse {
+      0% { background: radial-gradient(circle at center, #001220, #000); }
+      100% { background: radial-gradient(circle at center, #002040, #000); }
+    }
+
+    header {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 15px 40px; background: rgba(0,0,0,0.5);
+      position: fixed; width: 100%; top: 0; left: 0; backdrop-filter: blur(10px);
+      z-index: 1000; border-bottom: 1px solid #00bfff33;
+    }
+    .logo { font-size: 1.4em; color: #00bfff; font-weight: bold; letter-spacing: 1px; }
+    nav a {
+      color: #ccc; text-decoration: none; margin: 0 10px; font-weight: 500; transition: 0.3s;
+    }
+    nav a:hover, nav a.active { color: #00bfff; }
+
+    section { min-height: 100vh; padding: 100px 20px 60px; display: none; animation: fadeIn 1s ease; }
+    section.active { display: block; }
+
+    .hero { text-align: center; }
+    .hero h1 { font-size: 2.5em; color: #00bfff; margin-bottom: 15px; }
+    .hero p { color: #ddd; font-size: 1.2em; margin-bottom: 25px; }
+    .btn {
+      background: #00bfff; color: #000; padding: 12px 25px;
+      text-decoration: none; border-radius: 10px; font-weight: bold;
+      box-shadow: 0 0 10px #00bfff, 0 0 20px #00bfff44; transition: 0.3s;
+    }
+    .btn:hover { box-shadow: 0 0 25px #00bfff; transform: scale(1.05); }
+
+    .about-box { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 20px; margin-top: 40px; }
+    .profile {
+      border-radius: 50%;
+      width: 200px;
+      height: 200px;
+      border: 3px solid #00bfff;
+      box-shadow: 0 0 20px #00bfff, 0 0 40px #00bfff66;
+      transition: 0.4s;
+    }
+    .profile:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 30px #00bfff, 0 0 60px #00bfff99;
+    }
+    .about-box .text { max-width: 500px; text-align: center; }
+    .about-box p { margin: 10px 0; line-height: 1.8; color: #ccc; }
+
+    .projects-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px; margin-top: 40px;
+    }
+    .project {
+      background: #111; border: 1px solid #00bfff33; border-radius: 15px;
+      padding: 20px; text-align: center; transition: 0.3s;
+      box-shadow: 0 0 15px #00bfff22;
+    }
+    .project:hover { transform: translateY(-8px); box-shadow: 0 0 25px #00bfff55; }
+    .project h3 { color: #00bfff; margin-bottom: 10px; }
+    .project a {
+      color: #000; background: #00bfff; padding: 8px 15px; border-radius: 8px;
+      text-decoration: none; font-weight: bold;
+    }
+
+    .skills-list {
+      display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-top: 40px;
+    }
+    .skill {
+      background: #00bfff22; border: 1px solid #00bfff55;
+      padding: 10px 20px; border-radius: 10px; font-weight: bold; color: #00bfff;
+    }
+
+    form {
+      max-width: 400px; margin: 40px auto; display: flex; flex-direction: column; gap: 15px;
+    }
+    input, textarea {
+      padding: 10px; border: none; border-radius: 8px; outline: none;
+      background: #111; color: #fff; border: 1px solid #00bfff44;
+    }
+    button {
+      background: #00bfff; border: none; padding: 12px;
+      border-radius: 8px; font-weight: bold; color: #000; cursor: pointer;
+    }
+    footer {
+      text-align: center; padding: 20px; border-top: 1px solid #00bfff22;
+      color: #888; font-size: 0.9em;
+    }
+
+    @keyframes fadeIn { from {opacity: 0; transform: translateY(20px);} to {opacity: 1; transform: translateY(0);} }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">⚡ Zohir Dev</div>
+    <nav>
+      <a href="#home" class="active">الرئيسية</a>
+      <a href="#about">من أنا</a>
+      <a href="#projects">أعمالي</a>
+      <a href="#skills">مهاراتي</a>
+      <a href="#contact">تواصل</a>
+    </nav>
+  </header>
+
+  <!-- الرئيسية -->
+  <section id="home" class="active hero">
+    <h1>مرحبًا بك في عالمي الرقمي ⚡</h1>
+    <p>أنا <span style="color:#00bfff;">زهير تارش</span>، مبرمج شغوف أبتكر تطبيقات فريدة وأفكار مبتكرة.</p>
+    <a href="#about" class="btn">تعرف عليّ أكثر</a>
+  </section>
+
+  <!-- من أنا -->
+  <section id="about">
+    <h1>من أنا</h1>
+    <div class="about-box">
+      <img src="https://i.ibb.co/tyPJYzL/file-0000000080f861f59e02a741844db983.png" alt="Zohir Tarsh" class="profile">
+      <div class="text">
+        <h2>زهير تارش</h2>
+        <p>من <strong>الجزائر - مدينة الحجيرة</strong> 🇩🇿</p>
+        <p>مواليد <strong>09 / 11 / 2006</strong></p>
+        <p>أتقن لغة <strong>HTML</strong> جيدًا 😍 وأحب اكتشاف تقنيات جديدة كل يوم.</p>
+        <p>مبرمج شغوف أحب تطوير تطبيقات مبتكرة في مجالات مختلفة وأسعى لتقديم أفكار جديدة في عالم البرمجة.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- أعمالي -->
+  <section id="projects">
+    <h1>أعمالي</h1>
+    <div class="projects-grid">
+      <div class="project">
+        <h3>Zohir Sports TV</h3>
+        <p>تطبيق لبث المباريات والقنوات الرياضية بجودة عالية.</p>
+        <a href="https://upload.app/download/zohir-sports-tv/zohirkoora.appduz/0d38a92b75030ffabd57fa2c097032a958a864d7f6373b49b4d7ccfdc1c12537" target="_blank">تحميل التطبيق</a>
+      </div>
+      <div class="project">
+        <h3>Zohir AI</h3>
+        <p>أداة ذكاء اصطناعي للمحادثة الذكية والتفاعل الواقعي.</p>
+        <a href="#">قريبًا</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- مهاراتي -->
+  <section id="skills">
+    <h1>مهاراتي</h1>
+    <div class="skills-list">
+      <div class="skill">HTML</div>
+      <div class="skill">CSS</div>
+      <div class="skill">JavaScript</div>
+      <div class="skill">تصميم واجهات</div>
+      <div class="skill">تطوير تطبيقات</div>
+    </div>
+  </section>
+
+  <!-- تواصل -->
+  <section id="contact">
+    <h1>تواصل معي</h1>
+    <form onsubmit="event.preventDefault(); alert('تم إرسال الرسالة بنجاح!');">
+      <input type="text" placeholder="الاسم الكامل" required>
+      <input type="email" placeholder="البريد الإلكتروني" value="zohirmtoahed@gmail.com" required>
+      <textarea rows="4" placeholder="اكتب رسالتك هنا..." required></textarea>
+      <button type="submit">إرسال</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© جميع الحقوق محفوظة ⚡ <strong>Zohir Dev</strong> 2025</p>
+  </footer>
+
+  <script>
+    const links = document.querySelectorAll("nav a");
+    const sections = document.querySelectorAll("section");
+    links.forEach(link => {
+      link.addEventListener("click", e => {
+        e.preventDefault();
+        const target = link.getAttribute("href").substring(1);
+        sections.forEach(sec => sec.classList.remove("active"));
+        document.getElementById(target).classList.add("active");
+        links.forEach(l => l.classList.remove("active"));
+        link.classList.add("active");
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+    });
+  </script>
+</body>
+</html>
